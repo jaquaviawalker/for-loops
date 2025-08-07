@@ -44,3 +44,4 @@ while (b <= num2){
     b++;
 }
 console.log(sum2)
+
